@@ -5,7 +5,10 @@
 
 #pragma once
 
+#include <cstdint>
 #include <chrono>
+#include <utility>
+#include <string_view>
 
 inline uint64_t unix_time() {
     return std::chrono::duration_cast<std::chrono::nanoseconds>(
@@ -15,7 +18,7 @@ inline uint64_t unix_time() {
 
 void print_file_contents(std::string_view file_path);
 
-void print_fill(std::pair<int, double> fill, int quantity, u_int64_t start_time, u_int64_t end_time);
+void print_fill(std::pair<int, double> fill, int quantity, uint64_t start_time, uint64_t end_time);
 
 #include <iostream>
 #include <functional>

@@ -52,9 +52,9 @@ int main(){
 				cout << "\nSubmitting market " << ((side == Side::buy) ? "buy":"sell") 
                     << " order for " << quantity << " units.." << "\n";
 				
-				u_int64_t start_time = unix_time();
+				uint64_t start_time = unix_time();
                 std::pair<int,double> fill = ob.handle_order(order_type, quantity, side);
-				u_int64_t end_time = unix_time();
+				uint64_t end_time = unix_time();
 			    
                 print_fill(fill, quantity, start_time, end_time);
 			}else if(order_type == OrderType::limit){
@@ -64,9 +64,9 @@ int main(){
 				cout << "\nSubmitting limit " << ((side == Side::buy) ? "buy":"sell") 
                     << " order for " << quantity << " units @ $" << price << ".." << "\n";
 
-				u_int64_t start_time = unix_time();
+				uint64_t start_time = unix_time();
                 std::pair<int,double> fill = ob.handle_order(order_type, quantity, side, price);
-				u_int64_t end_time = unix_time();
+				uint64_t end_time = unix_time();
 
                 print_fill(fill, quantity, start_time, end_time);
 			}

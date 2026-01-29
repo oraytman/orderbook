@@ -83,7 +83,7 @@ std::pair<int, double> Orderbook::fill_order(map<double, deque<unique_ptr<Order>
             // Process orders at this price level while there are orders and the incoming order is not fully filled
             while (!orders.empty() && order_quantity > 0) {
                 auto& current_order = orders.front();
-                const u_int64_t order_id = current_order->id;
+                const uint64_t order_id = current_order->id;
                 int current_qty = current_order->quantity;
                 double current_price = current_order->price;
 

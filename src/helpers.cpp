@@ -22,7 +22,7 @@ void print_file_contents(std::string_view file_path){
     file.close();
 }
 
-void print_fill(std::pair<int, double> fill, int quantity, u_int64_t start_time, u_int64_t end_time){
+void print_fill(std::pair<int, double> fill, int quantity, uint64_t start_time, uint64_t end_time){
     cout << "\033[33mFilled " << fill.first << "/" << quantity << " units @ $" 
         << fill.second/fill.first << " average price. Time taken: " 
         << (end_time-start_time) << " nano seconds\033[0m" << "\n";
